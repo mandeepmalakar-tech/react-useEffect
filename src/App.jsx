@@ -33,6 +33,7 @@ function App() {
       console.log("User Offline");
     };
 
+    // setup
     window.addEventListener("online", handleOnline);
     window.addEventListener("offline", handleOffline);
 
